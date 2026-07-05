@@ -1,0 +1,3 @@
+# Required packages for CourseraAIAgent project
+# For Python 3.8 compatibility, using older versions
+litellm<1.40.0
